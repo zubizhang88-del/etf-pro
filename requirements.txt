@@ -1,2 +1,5 @@
-streamlit
-pandas
+streamlit>=1.37,<2
+yfinance>=0.2.54
+pandas>=2,<3
+numpy>=1.26
+plotly>=5.24
